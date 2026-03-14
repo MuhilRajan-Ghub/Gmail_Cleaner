@@ -35,6 +35,7 @@ You must create OAuth credentials to allow the script to access your Gmail.
 ### Step 1: Create a Google Cloud Project
 
 Go to: https://console.cloud.google.com/
+
 Create a new project.
 
 ### Step 2: Enable Gmail API
@@ -42,17 +43,25 @@ Create a new project.
 Navigate to: APIs & Services → Library
 
 Search for: Gmail API
+
 Enable it.
 
 ### Step 3: Create OAuth Credentials
 
 Go to: APIs & Services → Credentials
+
 Create credentials → **OAuth Client ID**
 
 Application type: Desktop Application
+
 Download the credentials JSON file.
 
-Rename it to: ``` credentials.json ```
+Rename it to: 
+
+``` 
+credentials.json
+```
+
 Place it in the project folder.
 
 ---
